@@ -1,0 +1,6 @@
+{
+  "name": "Tavolo 3",
+  "description": "Tracker per tre amici al sushi: conta pezzi, piatti, categorie personalizzate e bicchieri d'acqua.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
